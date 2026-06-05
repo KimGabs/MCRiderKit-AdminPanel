@@ -1,0 +1,6 @@
+{
+  "name": "Firebase Quiz Admin Panel",
+  "description": "An elegant Firebase-powered administrator dashboard for user management, role-based access control, and quiz analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
